@@ -1,0 +1,16 @@
+{
+  "name": "markdown-editor",
+  "version": "1.0.0",
+  "description": "Lightweight Notion-like WYSIWYG markdown editor",
+  "type": "module",
+  "bin": {
+    "mkd": "./bin/md.js"
+  },
+  "scripts": {
+    "start": "node bin/md.js"
+  },
+  "dependencies": {
+    "open": "^10.1.0",
+    "ws": "^8.18.0"
+  }
+}

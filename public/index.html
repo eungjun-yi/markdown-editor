@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>md</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+</head>
+<body>
+<div id="editor" contenteditable="true" spellcheck="false"></div>
+<div id="slash-menu" hidden>
+  <div class="menu-item" data-type="h1">H1 제목</div>
+  <div class="menu-item" data-type="h2">H2 제목</div>
+  <div class="menu-item" data-type="h3">H3 소제목</div>
+  <div class="menu-item" data-type="ul">• 글머리 기호</div>
+  <div class="menu-item" data-type="ol">1. 번호 목록</div>
+  <div class="menu-item" data-type="blockquote">❝ 인용</div>
+  <div class="menu-item" data-type="code">⌨ 코드 블록</div>
+  <div class="menu-item" data-type="mermaid">⬡ Mermaid 다이어그램</div>
+  <div class="menu-item" data-type="hr">— 구분선</div>
+</div>
+<div id="status"></div>
+<script src="editor.js"></script>
+</body>
+</html>
